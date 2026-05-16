@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMA Negeri 9 Cirebon</title>
+  <style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background: #0d47a1;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #1565c0;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+   
+    /* Hero Section */
+    .hero {
+      height: 70vh;
+      background:url('foto-sekolah.jpg');
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      text-align: center;
+      margin:0;
+      padding:0;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 20px;
+    }
+    .hero button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: yellow;
+      color: #0d47a1;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .hero button:hover {
+      background: orange;
+      color: white;
+    }
+
+    /* Konten */
+    main {
+      padding: 20px;
+      text-align: center;
+    }
+    footer {
+      background: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    
+    /* Hero Section */
+    .container {
+      display: flex;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    
+    /* Kolom Kiri */
+    .kiri {
+      flex: 1;
+      padding: 30px;
+      border-right: 1px solid #eee;
+    }
+    
+    .kiri h2 {
+      margin-top: 0;
+      color: white;
+    }
+    
+    .sosmed a {
+      display: block;
+      margin: 10px 0;
+      color: white;
+      text-decoration: none;
+    }
+    
+    .sosmed a:hover {
+      color: #007BFF;
+    }
+    
+    /* Kolom Kanan */
+    .kanan {
+      flex: 1;
+      padding: 30px;
+    }
+    
+    .kanan h2 {
+      margin-top: 0;
+      color: white;
+    }
+    
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    
+    label {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    
+    input, textarea {
+      margin-top: 5px;
+      padding: 10px;
+      border: 1px solid #ccc
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      border: none;
+      background: #077BFF;
+      color: white;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+    
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      border: none;
+      background: #007BFF;
+      color: #white;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    
+    button a:hover {
+      background: #0056b3;
+    }
+    
+    /* Konten */
+    main {
+      padding: 20px;
+      text-align: center;
+    }
+    footer {
+      background: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    /* Responsive HP */
+    @media (max-width: 768px) {.container {
+      flex-direction: column;
+      background-color: #0056b3;
+      color: white;
+    }
+    .kiri {
+      border-right: none;
+      border-bottom: 1px solid #eee;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SMA Negeri 9 Cirebon</h1>
+    <marquee>Selamat datang di website sekolah kami</marquee>
+  </header>
+
+  <nav>
+   <a href="index.html" >Home</a>
+    <a href="profil.html">Profil</a>
+    <a href="visi&misi.html">Visi-Misi</a>
+    <a href="eskul.html">Eskul</a>
+    <a href="kontak.html"style="color:yellow">Kontak</a>
+  </nav>
+
+  <main>
+<h1>Hubungi Kami</h1>
+   <div class="container">
+     <!-- Kolom kiri -->
+     <div class="kiri">
+       <h1>Kontak Kami</h1>
+       <p>Silakan hubungi atau ikuti sosial media kami:</p>
+       <div class="sosmed">
+         <a href="#">📞 Telepon: +62 812-3456-7890</a>
+         <a href="#">📧 Email: @sma9crb.com</a>
+         <a href="#">📍 Alamat: Jl. Pramuka No. 12</a>
+         <br>
+         <a href="#">🌐 Instagram</a>
+         <a href="#">🌐 Facebook</a>
+         <a href="#">🌐 YouTube</a>
+       </div>
+      </div>
+      
+      <!-- Kolom kanan -->
+      <div class="kanan">
+        <h2>Kirim Pesan</h2>
+        <form>
+          <label for="nama">Nama:</label>
+          <input type="text" id="nama" name="nama" placeholder="Masukkan nama">
+          
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="Masukkan email">
+          
+          <label for="pesan">Pesan:</label>
+          <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan..."></textarea>
+          
+          <button type="submit">Kirim</button>
+         </form>
+       </div>
+     </div>
+    </main>
+
+  <footer>
+    &copy; 2026 SMA Negeri 9 Cirebon
+  </footer>
+
+</body>
+</html>
